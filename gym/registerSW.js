@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/odysseus-phone/gym/sw.js', { scope: '/odysseus-phone/gym/' })})}
