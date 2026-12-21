@@ -1,53 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <!-- Odysseus: one sail on a dark sea, under the star that points home. Drawn on the macOS
-       icon grid: an 824 px continuous-corner body on a 1024 canvas, lit from above, with
-       the soft contact shadow every Big Sur icon sits on. -->
+  <!-- Gym: a Corinthian helmet, face on, under a blood-red crest. Full bleed: the phone rounds
+       the corners itself. Same blood red, iron and bronze as the app. -->
   <defs>
-    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2f5fa8"/>
-      <stop offset="0.55" stop-color="#1a3a73"/>
-      <stop offset="1" stop-color="#0c1b3d"/>
-    </linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
-      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="sail" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#d4def0"/>
-    </linearGradient>
-    <linearGradient id="sail2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e9eef8"/>
-      <stop offset="1" stop-color="#b9c7e2"/>
-    </linearGradient>
-    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#e8b65a"/>
-      <stop offset="1" stop-color="#b9822c"/>
-    </linearGradient>
-    <radialGradient id="star" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#fff6d8"/>
-      <stop offset="1" stop-color="#f3c867"/>
+    <radialGradient id="bg" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#a42a22"/>
+      <stop offset="0.45" stop-color="#5e1210"/>
+      <stop offset="1" stop-color="#140303"/>
     </radialGradient>
-    <filter id="drop" x="-10%" y="-10%" width="120%" height="125%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.28"/>
-    </filter>
-    <filter id="lift" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#050d22" flood-opacity="0.45"/>
-    </filter>
-    <clipPath id="body"><path d="M924.0,512.0 L923.8,638.6 L923.1,679.0 L922.0,708.2 L920.4,731.8 L918.3,751.9 L915.8,769.6 L912.8,785.3 L909.4,799.5 L905.4,812.4 L901.0,824.2 L896.0,835.1 L890.5,845.1 L884.5,854.3 L877.9,862.8 L870.7,870.7 L862.8,877.9 L854.3,884.5 L845.1,890.5 L835.1,896.0 L824.2,901.0 L812.4,905.4 L799.5,909.4 L785.3,912.8 L769.6,915.8 L751.9,918.3 L731.8,920.4 L708.2,922.0 L679.0,923.1 L638.6,923.8 L512.0,924.0 L385.4,923.8 L345.0,923.1 L315.8,922.0 L292.2,920.4 L272.1,918.3 L254.4,915.8 L238.7,912.8 L224.5,909.4 L211.6,905.4 L199.8,901.0 L188.9,896.0 L178.9,890.5 L169.7,884.5 L161.2,877.9 L153.3,870.7 L146.1,862.8 L139.5,854.3 L133.5,845.1 L128.0,835.1 L123.0,824.2 L118.6,812.4 L114.6,799.5 L111.2,785.3 L108.2,769.6 L105.7,751.9 L103.6,731.8 L102.0,708.2 L100.9,679.0 L100.2,638.6 L100.0,512.0 L100.2,385.4 L100.9,345.0 L102.0,315.8 L103.6,292.2 L105.7,272.1 L108.2,254.4 L111.2,238.7 L114.6,224.5 L118.6,211.6 L123.0,199.8 L128.0,188.9 L133.5,178.9 L139.5,169.7 L146.1,161.2 L153.3,153.3 L161.2,146.1 L169.7,139.5 L178.9,133.5 L188.9,128.0 L199.8,123.0 L211.6,118.6 L224.5,114.6 L238.7,111.2 L254.4,108.2 L272.1,105.7 L292.2,103.6 L315.8,102.0 L345.0,100.9 L385.4,100.2 L512.0,100.0 L638.6,100.2 L679.0,100.9 L708.2,102.0 L731.8,103.6 L751.9,105.7 L769.6,108.2 L785.3,111.2 L799.5,114.6 L812.4,118.6 L824.2,123.0 L835.1,128.0 L845.1,133.5 L854.3,139.5 L862.8,146.1 L870.7,153.3 L877.9,161.2 L884.5,169.7 L890.5,178.9 L896.0,188.9 L901.0,199.8 L905.4,211.6 L909.4,224.5 L912.8,238.7 L915.8,254.4 L918.3,272.1 L920.4,292.2 L922.0,315.8 L923.1,345.0 L923.8,385.4 L924.0,512.0Z"/></clipPath>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a9ea6"/>
+      <stop offset="0.3" stop-color="#5a5e66"/>
+      <stop offset="0.7" stop-color="#2a2c31"/>
+      <stop offset="1" stop-color="#0c0d0f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.7" r="0.6">
+      <stop offset="0" stop-color="#ff3b2a"/>
+      <stop offset="0.5" stop-color="#8a0d08"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <linearGradient id="crest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2382c"/>
+      <stop offset="0.6" stop-color="#9c1714"/>
+      <stop offset="1" stop-color="#4a0907"/>
+    </linearGradient>
+    <linearGradient id="slot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="1" stop-color="#3a0605"/>
+    </linearGradient>
   </defs>
-  <path d="M924.0,512.0 L923.8,638.6 L923.1,679.0 L922.0,708.2 L920.4,731.8 L918.3,751.9 L915.8,769.6 L912.8,785.3 L909.4,799.5 L905.4,812.4 L901.0,824.2 L896.0,835.1 L890.5,845.1 L884.5,854.3 L877.9,862.8 L870.7,870.7 L862.8,877.9 L854.3,884.5 L845.1,890.5 L835.1,896.0 L824.2,901.0 L812.4,905.4 L799.5,909.4 L785.3,912.8 L769.6,915.8 L751.9,918.3 L731.8,920.4 L708.2,922.0 L679.0,923.1 L638.6,923.8 L512.0,924.0 L385.4,923.8 L345.0,923.1 L315.8,922.0 L292.2,920.4 L272.1,918.3 L254.4,915.8 L238.7,912.8 L224.5,909.4 L211.6,905.4 L199.8,901.0 L188.9,896.0 L178.9,890.5 L169.7,884.5 L161.2,877.9 L153.3,870.7 L146.1,862.8 L139.5,854.3 L133.5,845.1 L128.0,835.1 L123.0,824.2 L118.6,812.4 L114.6,799.5 L111.2,785.3 L108.2,769.6 L105.7,751.9 L103.6,731.8 L102.0,708.2 L100.9,679.0 L100.2,638.6 L100.0,512.0 L100.2,385.4 L100.9,345.0 L102.0,315.8 L103.6,292.2 L105.7,272.1 L108.2,254.4 L111.2,238.7 L114.6,224.5 L118.6,211.6 L123.0,199.8 L128.0,188.9 L133.5,178.9 L139.5,169.7 L146.1,161.2 L153.3,153.3 L161.2,146.1 L169.7,139.5 L178.9,133.5 L188.9,128.0 L199.8,123.0 L211.6,118.6 L224.5,114.6 L238.7,111.2 L254.4,108.2 L272.1,105.7 L292.2,103.6 L315.8,102.0 L345.0,100.9 L385.4,100.2 L512.0,100.0 L638.6,100.2 L679.0,100.9 L708.2,102.0 L731.8,103.6 L751.9,105.7 L769.6,108.2 L785.3,111.2 L799.5,114.6 L812.4,118.6 L824.2,123.0 L835.1,128.0 L845.1,133.5 L854.3,139.5 L862.8,146.1 L870.7,153.3 L877.9,161.2 L884.5,169.7 L890.5,178.9 L896.0,188.9 L901.0,199.8 L905.4,211.6 L909.4,224.5 L912.8,238.7 L915.8,254.4 L918.3,272.1 L920.4,292.2 L922.0,315.8 L923.1,345.0 L923.8,385.4 L924.0,512.0Z" fill="url(#sea)" filter="url(#drop)"/>
-  <g clip-path="url(#body)">
-    <path d="M100,660 C260,628 380,690 512,662 C650,632 770,690 924,656 L924,924 L100,924 Z" fill="#0a1734" opacity="0.55"/>
-    <path d="M100,720 C250,694 390,748 512,724 C650,698 780,748 924,720" fill="none" stroke="#5f8fd6" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
-    <rect x="100" y="100" width="824" height="824" fill="url(#sheen)"/>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- crest -->
+  <path d="M430 352 L300 150 L372 196 L350 92 L428 160 L440 48 L494 140 L512 22 L530 140 L584 48 L596 160 L674 92 L652 196 L724 150 L594 352 Z"
+        fill="url(#crest)" stroke="#2a0403" stroke-width="10" stroke-linejoin="round"/>
+  <g stroke="#3a0605" stroke-width="6" stroke-linecap="round" opacity="0.6" fill="none">
+    <path d="M512 70 V330"/><path d="M470 120 L478 330"/><path d="M554 120 L546 330"/>
+    <path d="M410 150 L446 330"/><path d="M614 150 L578 330"/>
   </g>
-  <g filter="url(#lift)">
-    <path d="M520,248 C600,330 640,470 628,604 L520,604 Z" fill="url(#sail)"/>
-    <path d="M496,300 C430,380 398,500 404,604 L496,604 Z" fill="url(#sail2)"/>
-    <rect x="502" y="228" width="12" height="392" rx="6" fill="#f4f6fb"/>
-    <path d="M332,628 L700,628 C684,676 640,700 584,700 L432,700 C378,700 344,672 332,628 Z" fill="url(#hull)"/>
-  </g>
-  <path d="M742,214 L754,250 L792,252 L762,274 L772,310 L742,290 L712,310 L722,274 L692,252 L730,250 Z" fill="url(#star)"/>
-  <path d="M924.0,512.0 L923.8,638.6 L923.1,679.0 L922.0,708.2 L920.4,731.8 L918.3,751.9 L915.8,769.6 L912.8,785.3 L909.4,799.5 L905.4,812.4 L901.0,824.2 L896.0,835.1 L890.5,845.1 L884.5,854.3 L877.9,862.8 L870.7,870.7 L862.8,877.9 L854.3,884.5 L845.1,890.5 L835.1,896.0 L824.2,901.0 L812.4,905.4 L799.5,909.4 L785.3,912.8 L769.6,915.8 L751.9,918.3 L731.8,920.4 L708.2,922.0 L679.0,923.1 L638.6,923.8 L512.0,924.0 L385.4,923.8 L345.0,923.1 L315.8,922.0 L292.2,920.4 L272.1,918.3 L254.4,915.8 L238.7,912.8 L224.5,909.4 L211.6,905.4 L199.8,901.0 L188.9,896.0 L178.9,890.5 L169.7,884.5 L161.2,877.9 L153.3,870.7 L146.1,862.8 L139.5,854.3 L133.5,845.1 L128.0,835.1 L123.0,824.2 L118.6,812.4 L114.6,799.5 L111.2,785.3 L108.2,769.6 L105.7,751.9 L103.6,731.8 L102.0,708.2 L100.9,679.0 L100.2,638.6 L100.0,512.0 L100.2,385.4 L100.9,345.0 L102.0,315.8 L103.6,292.2 L105.7,272.1 L108.2,254.4 L111.2,238.7 L114.6,224.5 L118.6,211.6 L123.0,199.8 L128.0,188.9 L133.5,178.9 L139.5,169.7 L146.1,161.2 L153.3,153.3 L161.2,146.1 L169.7,139.5 L178.9,133.5 L188.9,128.0 L199.8,123.0 L211.6,118.6 L224.5,114.6 L238.7,111.2 L254.4,108.2 L272.1,105.7 L292.2,103.6 L315.8,102.0 L345.0,100.9 L385.4,100.2 L512.0,100.0 L638.6,100.2 L679.0,100.9 L708.2,102.0 L731.8,103.6 L751.9,105.7 L769.6,108.2 L785.3,111.2 L799.5,114.6 L812.4,118.6 L824.2,123.0 L835.1,128.0 L845.1,133.5 L854.3,139.5 L862.8,146.1 L870.7,153.3 L877.9,161.2 L884.5,169.7 L890.5,178.9 L896.0,188.9 L901.0,199.8 L905.4,211.6 L909.4,224.5 L912.8,238.7 L915.8,254.4 L918.3,272.1 L920.4,292.2 L922.0,315.8 L923.1,345.0 L923.8,385.4 L924.0,512.0Z" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="3"/>
+  <rect x="384" y="336" width="256" height="34" rx="10" fill="#2a1406"/>
+  <!-- helmet -->
+  <path d="M512 330 C704 330 806 456 806 626 L796 806 L704 934 L600 956 L578 842 L512 818 L446 842 L424 956 L320 934 L228 806 L218 626 C218 456 320 330 512 330 Z"
+        fill="url(#bronze)" stroke="#c08a36" stroke-width="16" stroke-linejoin="round"/>
+  <!-- brow ridge and centre line -->
+  <path d="M258 520 L490 600 L534 600 L766 520" fill="none" stroke="#d9a650" stroke-width="12" stroke-linejoin="round" opacity="0.95"/>
+  <path d="M512 352 V596" stroke="#c9ccd2" stroke-width="8" opacity="0.35"/>
+  <!-- eye slots, slanted down to the nose: the scowl -->
+  <path d="M270 548 L486 626 L486 694 L318 672 Z" fill="url(#glow)"/>
+  <path d="M754 548 L538 626 L538 694 L706 672 Z" fill="url(#glow)"/>
+  <!-- mouth gap between the cheek guards -->
+  <path d="M484 760 L540 760 L566 960 L458 960 Z" fill="url(#slot)"/>
+  <path d="M486 690 L486 770 L512 790 L538 770 L538 690" fill="none" stroke="#c08a36" stroke-width="10" stroke-linejoin="round" opacity="0.8"/>
+  <!-- cheek guard edges and battle scratches -->
+  <path d="M300 720 C330 820 380 890 424 920" fill="none" stroke="#2a1406" stroke-width="8" opacity="0.6"/>
+  <path d="M724 720 C694 820 644 890 600 920" fill="none" stroke="#2a1406" stroke-width="8" opacity="0.6"/>
+  <path d="M640 420 L700 492 M622 444 L668 500" stroke="#c9ccd2" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
 </svg>
